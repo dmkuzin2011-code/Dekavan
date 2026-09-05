@@ -1,7 +1,7 @@
 <h1 align="center">Hi, i'm Dekavan🥬</h1>
-<div class="center">
+<div align="center">
     <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="100">
-<br><br>
+</div>
 <h2 align="center">About Me</h2>
 <p align="center">I'm a backend developer and DBA.</p>
 <div align="center">
