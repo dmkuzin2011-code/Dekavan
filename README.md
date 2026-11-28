@@ -7,7 +7,7 @@
 <div align="center">
     <h2 align="center">🛠 Skills</h2>
     <img width="50" height="50" src="https://skillicons.dev/icons?i=python">
-    <img width="50" height="50" src="https://skillicons.dev/icons?i=go"> 
+    <img width="50" height="50" src="https://skillicons.dev/icons?i=rust"> 
     <img width="50" height="50" src="https://icon.icepanel.io/Technology/svg/SQLAlchemy.svg"> 
     <img width="50" height="50" src="https://skillicons.dev/icons?i=mysql"> 
     <img width="50" height="50" src="https://skillicons.dev/icons?i=postgres"> 
